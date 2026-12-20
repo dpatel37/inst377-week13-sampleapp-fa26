@@ -59,3 +59,4 @@ I did not use `PATCH`, `PUT`, or `DELETE` yet.
 I have 2 files called index.js and you have to be carefull with which one you use at what time
 **Future Roadmap**
 It would be nice to add PATCH and DELETE in the saved jobs so that users can edit or delete certain postings 
+It would also be better if we could put in filter options for the location or company
