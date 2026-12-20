@@ -1,0 +1,79 @@
+<html>
+    <head>
+        <title>Remote Job Search & Pipeline Tracker</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    </head>
+
+    <body onload="loadJobs(); loadSavedJobs();">
+        <h1 class="header_banner">Remote Job search & Pipeline Tracker</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="help.html">Help</a></li>
+            </ul>
+        </nav>
+
+        <div class="container">
+            <div class="search_bar">
+                <input type="text" id="searchInput" placeholder="Search by company, title, or location">
+                <button type="button" onclick="searchJobs()">Search</button>
+                <button type="button" onclick="resetSearch()">Reset</button>
+            </div>
+
+            <div class="split_layout">
+                <div class="left_column">
+                    <h2 id="jobsHeading">Open Roles</h2><br>
+                    <p>Use the buttons on the side to view the next job</p>
+
+                    <div class="swiper jobs_swiper">
+                        <div class="swiper-wrapper" id="jobsContainer"></div>
+                    </div>
+
+                    <div class="swiper_nav_row">
+                        <div class="swiper-button-prev"></div> 
+                        <div class="swiper-button-next"></div> 
+                    </div>
+                </div>
+
+                <div class="right_column">
+                    <h2>Application Pipeline</h2>
+
+                    <div id="pipelineSummary">
+                        <p>
+                            <b>Saved:</b> <span id="savedCount">0</span> |
+                            <b>Applied:</b> <span id="appliedCount">0</span> |
+                            <b>Interviewing:</b> <span id="interviewCount">0</span>
+                        </p>
+                    </div>
+
+                    <table class="pipeline_table">
+                        <thead>
+                            <tr>
+                                <th>Slug</th>
+                                <th>Title</th>
+                                <th>Company</th>
+                                <th>Location</th>
+                                <th>Status</th>
+                                <th>URL</th>
+                            </tr>
+                        </thead>
+                        <tbody id="pipelineBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="chart_section">
+            <h2>Pipeline Status Breakdown</h2>
+            <canvas id="pipelinePieChart" width="320" height="320"></canvas>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="index.js"></script>
+
+    </body>
+</html>
