@@ -3,6 +3,9 @@
 
 A full-stack Node.js and Express web application built for my INST 377 calss that lets users search remote job listings from the Arbeitnow API, browse open roles using a Swiper carousel, save jobs into a Supabase-backed application pipeline, and track status counts with a Chart.js pie chart.
 
+**Live Deployment (Vercel):** https://inst377-week13-sampleapp-fa26-dusky.vercel.app
+**Repository:** https://github.com/dpatel37/inst377-week13-sampleapp-fa26.git
+
 ## Target Browsers & Devices
 
 **Desktop (Primary Target):** Modern desktop versions of Google Chrome, Mozilla Firefox, Microsoft Edge, and Apple Safari.
